@@ -34,7 +34,7 @@ export function PracticeMap() {
       <div className="practice-map__frame">
         <iframe
           src={EMBED_URL}
-          title="MolarFixing location on Google Maps"
+          title="Smile Keepers Dental Care location on Google Maps"
           width="100%"
           height="100%"
           style={{ border: 0 }}
@@ -47,7 +47,7 @@ export function PracticeMap() {
       <div className="practice-map__footer">
         <span>
           <MapPin size={17} />
-          MolarFixing · Practice location
+          Smile Keepers Dental Care · Practice location
         </span>
 
         <a

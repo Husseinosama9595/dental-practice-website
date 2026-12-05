@@ -157,7 +157,7 @@ export function HomePage() {
               >
                 <Media
                   image={TREATMENT_IMAGES[index % TREATMENT_IMAGES.length]}
-                  alt={`${treatment.title} at MolarFixing`}
+                  alt={`${treatment.title} at Smile Keepers Dental Care`}
                   ratio="landscape"
                 />
                 <div className="treatment-card__body">

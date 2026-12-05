@@ -16,7 +16,7 @@ export interface PracticeConfig {
 }
 
 export const PRACTICE_CONFIG: PracticeConfig = {
-  name: 'MolarFixing',
+  name: 'Smile Keepers Dental Care',
   descriptor: 'MODERN DENTAL CARE',
   demoContent: true,
   seo: { siteOrigin: '' },

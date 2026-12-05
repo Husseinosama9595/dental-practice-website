@@ -366,7 +366,7 @@ export function SiteHeader() {
           <span className="topbar__meta">
             <Link to="/about">
               <Info size={15} strokeWidth={1.8} />
-              About MolarFixing
+              About Smile Keepers Dental Care
             </Link>
 
             <Link to="/contact">
@@ -377,7 +377,7 @@ export function SiteHeader() {
               href="https://maps.app.goo.gl/f8DmKqghRxeC5cFm6"
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="Find MolarFixing on Google Maps"
+              aria-label="Find Smile Keepers Dental Care on Google Maps"
             >
               <PinIcon />
               Find us on Google Maps
@@ -487,7 +487,7 @@ export function SiteFooter() {
           <div className="footer-brand">
             <strong>{PRACTICE_CONFIG.name}</strong>
             <p>
-              MolarFixing is here to make looking after your smile feel simpler.
+              Smile Keepers Dental Care is here to make looking after your smile feel simpler.
               Explore our dental treatments, discover your options and get in
               touch with our team to take the next step towards a healthier,
               more confident smile.
@@ -499,19 +499,19 @@ export function SiteFooter() {
 
             <div className="footer-socials__links">
               <a
-                href="https://www.instagram.com/YOUR_USERNAME"
+                href="https://www.instagram.com/smilekeepersdentalcare1"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Follow MolarFixing on Instagram"
+                aria-label="Follow Smile Keepers Dental Care on Instagram"
               >
                 <Instagram size={19} />
               </a>
 
               <a
-                href="https://www.facebook.com/YOUR_USERNAME"
+                href="https://www.facebook.com/profile.php?id=61596889778197"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Follow MolarFixing on Facebook"
+                aria-label="Follow Smile Keepers Dental Care on Facebook"
               >
                 <Facebook size={19} />
               </a>
@@ -520,7 +520,7 @@ export function SiteFooter() {
                 href="https://x.com/YOUR_USERNAME"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Follow MolarFixing on X"
+                aria-label="Follow Smile Keepers Dental Care on X"
               >
                 <SiX size={17} />
               </a>
@@ -529,7 +529,7 @@ export function SiteFooter() {
                 href="https://www.tiktok.com/@YOUR_USERNAME"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Follow MolarFixing on TikTok"
+                aria-label="Follow Smile Keepers Dental Care on TikTok"
               >
                 <SiTiktok size={18} />
               </a>
@@ -565,7 +565,7 @@ export function SiteFooter() {
                 href="https://maps.app.goo.gl/f8DmKqghRxeC5cFm6"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Find MolarFixing on Google Maps"
+                aria-label="Find Smile Keepers Dental Care on Google Maps"
               >
                 <PinIcon />
                 Find us on Google Maps
@@ -577,7 +577,7 @@ export function SiteFooter() {
         </div>
 
         <div className="footer-bottom">
-          <span>© {year} MolarFixing. All rights reserved.</span>
+          <span>© {year} Smile Keepers Dental Care. All rights reserved.</span>
           <nav aria-label="Legal information">
             <Link to="/privacy">Privacy</Link>
             <Link to="/cookies">Cookies</Link>
