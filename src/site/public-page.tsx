@@ -89,7 +89,7 @@ export function resolvePage(id: PageId, slug = ''): PageView {
         eyebrow: 'The practice · introduction',
         title: 'A little about the practice.',
         intro:
-          'The people, place and approach behind [PRACTICE NAME]. Practice-approved details will appear here when supplied.',
+          'The people, place and approach behind Smile Keepers Dental Care. Practice-approved details will appear here when supplied.',
         metaDescription: PUBLIC_CONTENT.about.map((section) => section.body).join(' ').slice(0, 300),
         sections: PUBLIC_CONTENT.about,
         isPlaceholder: aboutPlaceholder,

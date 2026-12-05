@@ -10,7 +10,7 @@ export const Route = createFileRoute('/smile-gallery/$slug')({
   head: ({ params }) => {
     const item = visibleGalleryCases.find((entry) => entry.slug === params.slug)
     return buildPageHead({
-      title: item ? `${item.title} | [PRACTICE NAME]` : fallback.title,
+      title: item ? `${item.title} | Smile Keepers Dental Care` : fallback.title,
       description: item ? item.summary : fallback.description,
       path: `/smile-gallery/${params.slug}`,
     })

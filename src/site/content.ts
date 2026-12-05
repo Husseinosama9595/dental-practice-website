@@ -111,91 +111,91 @@ const placeholderNotice =
 export const PUBLIC_CONTENT = {
   metadata: {
     about: {
-      title: '[PRACTICE NAME] | About the practice',
+      title: 'Smile Keepers Dental Care | About the practice',
       description:
-        'Learn about [PRACTICE NAME]. Practice story, care approach, and team information will be supplied by the practice.',
+        'Learn about Smile Keepers Dental Care. Practice story, care approach, and team information will be supplied by the practice.',
     },
     treatments: {
-      title: '[PRACTICE NAME] | Treatments',
+      title: 'Smile Keepers Dental Care | Treatments',
       description:
-        'Explore treatment information from [PRACTICE NAME]. Services and clinical details will be confirmed by the practice.',
+        'Explore treatment information from Smile Keepers Dental Care. Services and clinical details will be confirmed by the practice.',
     },
     treatment: {
-      title: '[TREATMENT NAME] | [PRACTICE NAME]',
+      title: '[TREATMENT NAME] | Smile Keepers Dental Care',
       description:
-        'Practice-reviewed information about [TREATMENT NAME] will be supplied by [PRACTICE NAME].',
+        'Practice-reviewed information about [TREATMENT NAME] will be supplied by Smile Keepers Dental Care.',
     },
     dentist: {
-      title: '[DENTIST NAME] | [PRACTICE NAME]',
+      title: '[DENTIST NAME] | Smile Keepers Dental Care',
       description:
-        'Meet the practitioner at [PRACTICE NAME]. Verified profile information will be supplied by the practice.',
+        'Meet the practitioner at Smile Keepers Dental Care. Verified profile information will be supplied by the practice.',
     },
     team: {
-      title: '[PRACTICE NAME] | Our team',
+      title: 'Smile Keepers Dental Care | Our team',
       description:
-        'Meet the team at [PRACTICE NAME]. Team profiles will appear when approved by the practice.',
+        'Meet the team at Smile Keepers Dental Care. Team profiles will appear when approved by the practice.',
     },
     patientInformation: {
-      title: '[PRACTICE NAME] | Patient information',
+      title: 'Smile Keepers Dental Care | Patient information',
       description:
-        'Practical patient information from [PRACTICE NAME]. Visit details and guidance will be supplied by the practice.',
+        'Practical patient information from Smile Keepers Dental Care. Visit details and guidance will be supplied by the practice.',
     },
     faqs: {
-      title: '[PRACTICE NAME] | Frequently asked questions',
+      title: 'Smile Keepers Dental Care | Frequently asked questions',
       description:
-        'Answers to common questions will be supplied and reviewed by [PRACTICE NAME].',
+        'Answers to common questions will be supplied and reviewed by Smile Keepers Dental Care.',
     },
     reviews: {
-      title: '[PRACTICE NAME] | Patient reviews',
+      title: 'Smile Keepers Dental Care | Patient reviews',
       description:
         'Patient reviews will appear here only after they are supplied, approved, and cleared for publication.',
     },
     journal: {
-      title: '[PRACTICE NAME] | Journal',
+      title: 'Smile Keepers Dental Care | Journal',
       description:
-        'Read articles from [PRACTICE NAME]. Journal content is locally maintained and reviewed by the practice.',
+        'Read articles from Smile Keepers Dental Care. Journal content is locally maintained and reviewed by the practice.',
     },
     article: {
-      title: '[ARTICLE TITLE] | [PRACTICE NAME]',
-      description: 'A practice-reviewed journal article from [PRACTICE NAME].',
+      title: '[ARTICLE TITLE] | Smile Keepers Dental Care',
+      description: 'A practice-reviewed journal article from Smile Keepers Dental Care.',
     },
     contact: {
-      title: '[PRACTICE NAME] | Contact',
+      title: 'Smile Keepers Dental Care | Contact',
       description:
-        'Contact [PRACTICE NAME] by telephone, WhatsApp, or email. Practice location and hours will be supplied.',
+        'Contact Smile Keepers Dental Care by telephone, WhatsApp, or email. Practice location and hours will be supplied.',
     },
     gallery: {
-      title: '[PRACTICE NAME] | Smile gallery',
+      title: 'Smile Keepers Dental Care | Smile gallery',
       description:
-        'Explore approved treatment case photography from [PRACTICE NAME]. Images and captions are supplied by the practice with documented consent.',
+        'Explore approved treatment case photography from Smile Keepers Dental Care. Images and captions are supplied by the practice with documented consent.',
     },
     caseStudy: {
-      title: '[CASE TITLE] | [PRACTICE NAME]',
+      title: '[CASE TITLE] | Smile Keepers Dental Care',
       description:
-        'Practice-approved case photography and context from [PRACTICE NAME]. Individual outcomes vary.',
+        'Practice-approved case photography and context from Smile Keepers Dental Care. Individual outcomes vary.',
     },
     consultation: {
-      title: '[PRACTICE NAME] | Request a consultation',
+      title: 'Smile Keepers Dental Care | Request a consultation',
       description:
-        'Send a consultation request to [PRACTICE NAME]. The request asks the practice to follow up and does not confirm an appointment.',
+        'Send a consultation request to Smile Keepers Dental Care. The request asks the practice to follow up and does not confirm an appointment.',
     },
     privacy: {
-      title: '[PRACTICE NAME] | Privacy policy',
+      title: 'Smile Keepers Dental Care | Privacy policy',
       description:
-        'Privacy information for [PRACTICE NAME]. This customer-specific policy requires legal review before launch.',
+        'Privacy information for Smile Keepers Dental Care. This customer-specific policy requires legal review before launch.',
     },
     cookies: {
-      title: '[PRACTICE NAME] | Cookie policy',
+      title: 'Smile Keepers Dental Care | Cookie policy',
       description:
-        'Cookie information for [PRACTICE NAME]. This policy will reflect the configured site integrations.',
+        'Cookie information for Smile Keepers Dental Care. This policy will reflect the configured site integrations.',
     },
     terms: {
-      title: '[PRACTICE NAME] | Terms of use',
+      title: 'Smile Keepers Dental Care | Terms of use',
       description:
-        'Terms information for [PRACTICE NAME]. Customer-specific terms require review before launch.',
+        'Terms information for Smile Keepers Dental Care. Customer-specific terms require review before launch.',
     },
     notFound: {
-      title: '[PRACTICE NAME] | Page not found',
+      title: 'Smile Keepers Dental Care | Page not found',
       description:
         'The requested page could not be found. Browse the practice website or contact the practice.',
     },
